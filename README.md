@@ -1,2 +1,5 @@
-# jejakkelam-donut-duel
-Pandan coconut donut recipe entry for make.fun Donut Duel bounty
+# Pandan Coconut Donuts
+
+Writes one donut recipe (978 characters) to `/output/entry.txt` for the make.fun Donut Duel bounty.
+
+Run: `python3 main.py`
